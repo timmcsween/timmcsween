@@ -17,7 +17,7 @@ Senior software engineer and technical leader. I architect the core systems of D
 
 ## How I work
 
-I have carried the same platform through four technology generations: QuickBasic → Visual Basic 6 → PowerBasic → C#/.NET WPF, plus a move of customer sites from WordPress to CI/CD-deployed static sites. Day to day I work AI-native, using Claude Code and Cursor / Grok Build.
+I have carried the same platform through four technology generations: QuickBasic → Visual Basic 6 → PowerBasic → C#/.NET WPF, plus a move of customer sites from WordPress to CI/CD-deployed static sites. Day to day I work AI-native, using Cursor / Grok Build.
 
 ## Education
 
