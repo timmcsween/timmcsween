@@ -13,11 +13,11 @@ Senior software engineer and technical leader. I architect the core systems of D
 - [Authentication Platform](https://timmcsween.com/work/auth-telemetry/) — 25M+ logins per season, with TOTP MFA and NIST-aligned credential policy.
 - [Print & PDF Subsystem](https://timmcsween.com/work/print-subsystem/) — 34M+ documents per quarter.
 - [Customer Site Modernization](https://timmcsween.com/work/static-site-modernization/) — page loads from 1–3 seconds to under 200ms, on WebView2 with CI/CD.
-- [Batch Extensions](https://timmcsween.com/work/batch-extensions/) — about 640K extensions per season.
+- [Automated Tax Extension Filing](https://timmcsween.com/work/batch-extensions/) — about 640K extensions per season.
 
 ## How I work
 
-I have carried the same platform through four technology generations: QuickBasic → Visual Basic 6 → PowerBasic → C#/.NET WPF, plus a move of customer sites from WordPress to CI/CD-deployed static sites. Day to day I work AI-native, using Cursor / Grok Build.
+I have carried the same platform through four technology generations: QuickBasic → Visual Basic 6 → PowerBasic → C#/.NET WPF, plus a move of customer sites from WordPress to CI/CD-deployed static sites. Day to day I work AI-native, using Cursor / Grok Build, Claude Code, and GitHub Copilot.
 
 ## Education
 
